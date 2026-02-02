@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ArgoCD Test App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        h1 { font-size: 3em; margin: 0 0 20px 0; }
+        p { font-size: 1.5em; margin: 10px 0; }
+        .version { font-size: 1em; opacity: 0.8; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Hello from ArgoCD!</h1>
+        <p>This app is deployed via GitOps</p>
+        <p class="version">Version: 1.0.0 | Branch: main</p>
+    </div>
+</body>
+</html>
