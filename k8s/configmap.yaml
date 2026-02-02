@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: hello-argocd-html
-  namespace: hello-argocd
+#   namespace: hello-argocd
 data:
   index.html: |
     <!DOCTYPE html>
